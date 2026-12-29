@@ -1,0 +1,120 @@
+const menuButton = document.querySelector(".menu-button");
+const navigation = document.querySelector(".navigation");
+const navigationLinks = document.querySelectorAll(".navigation a");
+
+menuButton.addEventListener("click", () => {
+  const isOpen = navigation.classList.toggle("open");
+
+  menuButton.setAttribute("aria-expanded", String(isOpen));
+  menuButton.setAttribute(
+    "aria-label",
+    isOpen ? "Close navigation" : "Open navigation"
+  );
+
+  document.body.classList.toggle("menu-open", isOpen);
+});
+
+navigationLinks.forEach((link) => {
+  link.addEventListener("click", () => {
+    navigation.classList.remove("open");
+    menuButton.setAttribute("aria-expanded", "false");
+    menuButton.setAttribute("aria-label", "Open navigation");
+    document.body.classList.remove("menu-open");
+  });
+});
+
+function updateStoreStatus() {
+  const statusText = document.querySelector("#store-status");
+  const statusDot = document.querySelector("#status-dot");
+
+  const parts = new Intl.DateTimeFormat("en-IN", {
+    timeZone: "Asia/Kolkata",
+    weekday: "short",
+    hour: "2-digit",
+    minute: "2-digit",
+    hourCycle: "h23"
+  }).formatToParts(new Date());
+
+  const values = Object.fromEntries(
+    parts
+      .filter((part) => part.type !== "literal")
+      .map((part) => [part.type, part.value])
+  );
+
+  const currentMinutes =
+    Number(values.hour) * 60 + Number(values.minute);
+
+  const isSunday = values.weekday === "Sun";
+  const openingMinutes = isSunday ? 10 * 60 : 9 * 60 + 30;
+  const closingMinutes = isSunday ? 19 * 60 : 20 * 60 + 30;
+
+  const isOpen =
+    currentMinutes >= openingMinutes &&
+    currentMinutes < closingMinutes;
+
+  statusDot.classList.remove("open", "closed");
+
+  if (isOpen) {
+    statusText.textContent = `Open now - closes at ${
+      isSunday ? "7:00 PM" : "8:30 PM"
+    }`;
+    statusDot.classList.add("open");
+  } else {
+    statusText.textContent = `Closed now - opens at ${
+      isSunday ? "10:00 AM" : "9:30 AM"
+    }`;
+    statusDot.classList.add("closed");
+  }
+}
+
+updateStoreStatus();
+setInterval(updateStoreStatus, 60000);
+
+document.querySelector("#current-year").textContent =
+  new Date().getFullYear();
+
+const contactForm = document.querySelector("#contact-form");
+const formMessage = document.querySelector("#form-message");
+
+contactForm.addEventListener("submit", (event) => {
+  event.preventDefault();
+
+  const name = document.querySelector("#customer-name").value.trim();
+  const phone = document.querySelector("#customer-phone").value.trim();
+  const message = document.querySelector("#customer-message").value.trim();
+
+  const phonePattern = /^[0-9+\-\s()]{7,18}$/;
+
+  formMessage.className = "form-message";
+
+  if (!name || !phone || !message) {
+    formMessage.textContent = "Please complete all fields.";
+    formMessage.classList.add("error");
+    return;
+  }
+
+  if (!phonePattern.test(phone)) {
+    formMessage.textContent = "Please enter a valid phone number.";
+    formMessage.classList.add("error");
+    return;
+  }
+
+  const subject = encodeURIComponent(
+    `Website enquiry from ${name}`
+  );
+
+  const body = encodeURIComponent(
+    `Name: ${name}\nPhone: ${phone}\n\nMessage:\n${message}`
+  );
+
+  /*
+    Replace the email below with the confirmed email address
+    for the Aluva outlet.
+  */
+  window.location.href =
+    `mailto:contact@anjalifab.com?subject=${subject}&body=${body}`;
+
+  formMessage.textContent =
+    "Your email application should open with the enquiry.";
+  formMessage.classList.add("success");
+});

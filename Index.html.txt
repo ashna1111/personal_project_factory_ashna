@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Manju Factory Outlet Aluva | Affordable Fashion</title>
+  <meta
+    name="description"
+    content="Visit Manju Factory Outlet Aluva for affordable clothing near Thottumugham Bridge, East Aluva, Kerala."
+  >
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  >
+  <link rel="stylesheet" href="styles.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ClothingStore",
+    "name": "Manju Factory Outlet Aluva",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "AM Road, near Thottumugham Bridge, East",
+      "addressLocality": "Aluva",
+      "addressRegion": "Kerala",
+      "postalCode": "683101",
+      "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday"
+        ],
+        "opens": "09:30",
+        "closes": "20:30"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": "Sunday",
+        "opens": "10:00",
+        "closes": "19:00"
+      }
+    ]
+  }
+  </script>
+</head>
+
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <a class="brand" href="#home" aria-label="Manju Factory Outlet home">
+        <span class="brand-mark">M</span>
+        <span>
+          <strong>Manju</strong>
+          <small>Factory Outlet</small>
+        </span>
+      </a>
+
+      <button
+        class="menu-button"
+        type="button"
+        aria-expanded="false"
+        aria-controls="main-navigation"
+        aria-label="Open navigation"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav id="main-navigation" class="navigation" aria-label="Main navigation">
+        <a href="#home">Home</a>
+        <a href="#categories">Categories</a>
+        <a href="#about">About</a>
+        <a href="#visit">Visit</a>
+        <a class="nav-cta" href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Affordable fashion in Aluva</p>
+
+          <h1>Factory outlet fashion at prices you will love.</h1>
+
+          <p class="hero-description">
+            Explore everyday clothing, comfortable styles, and value-focused
+            collections at Manju Factory Outlet Aluva.
+          </p>
+
+          <div class="hero-actions">
+            <a class="button button-primary" href="#categories">
+              Explore categories
+            </a>
+
+            <a
+              class="button button-secondary"
+              href="https://www.google.com/maps/search/?api=1&query=Manju+Factory+Outlet+Aluva"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Get directions
+            </a>
+          </div>
+
+          <ul class="feature-list" aria-label="Store benefits">
+            <li>Affordable prices</li>
+            <li>Convenient payments</li>
+            <li>Delivery listed</li>
+          </ul>
+        </div>
+
+        <aside class="store-card" aria-label="Store information">
+          <p class="store-label">Visit the Aluva outlet</p>
+          <h2>Open seven days</h2>
+
+          <div class="status-row">
+            <span id="status-dot" class="status-dot"></span>
+            <span id="store-status">Checking today's hours...</span>
+          </div>
+
+          <dl class="hours-list">
+            <div>
+              <dt>Monday-Saturday</dt>
+              <dd>9:30 AM-8:30 PM</dd>
+            </div>
+            <div>
+              <dt>Sunday</dt>
+              <dd>10:00 AM-7:00 PM</dd>
+            </div>
+          </dl>
+
+          <p class="address">
+            AM Road, near Thottumugham Bridge,<br>
+            East Aluva, Kerala 683101
+          </p>
+        </aside>
+      </div>
+    </section>
+
+    <section id="categories" class="section">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Shop by category</p>
+            <h2>Everyday fashion under one roof</h2>
+          </div>
+
+          <p>
+            Product availability changes by outlet. Contact the store before
+            travelling for a particular style or size.
+          </p>
+        </div>
+
+        <div class="category-grid">
+          <article class="category-card">
+            <span class="category-number">01</span>
+            <h3>Shirts</h3>
+            <p>Checks, prints, stripes, casual styles, and smart essentials.</p>
+          </article>
+
+          <article class="category-card">
+            <span class="category-number">02</span>
+            <h3>T-shirts</h3>
+            <p>Comfortable options for daily wear and relaxed weekends.</p>
+          </article>
+
+          <article class="category-card">
+            <span class="category-number">03</span>
+            <h3>Jeans</h3>
+            <p>Versatile denim styles designed for everyday use.</p>
+          </article>
+
+          <article class="category-card">
+            <span class="category-number">04</span>
+            <h3>Pants</h3>
+            <p>Casual pants, track pants, and comfortable wardrobe basics.</p>
+          </article>
+
+          <article class="category-card">
+            <span class="category-number">05</span>
+            <h3>Dress materials</h3>
+            <p>Affordable materials and designs for different occasions.</p>
+          </article>
+
+          <article class="category-card category-card-accent">
+            <span class="category-number">06</span>
+            <h3>New arrivals</h3>
+            <p>Visit the outlet to discover the newest available collections.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section about-section">
+      <div class="container about-grid">
+        <div>
+          <p class="eyebrow">Why shop with us?</p>
+          <h2>Style, value, and convenience.</h2>
+
+          <p class="large-text">
+            Manju Factory Outlet serves customers looking for practical
+            clothing and affordable fashion in and around Aluva.
+          </p>
+        </div>
+
+        <div class="benefit-grid">
+          <article>
+            <strong>4.2/5</strong>
+            <span>Rating shown on third-party listings</span>
+          </article>
+
+          <article>
+            <strong>7 days</strong>
+            <span>Open throughout the week</span>
+          </article>
+
+          <article>
+            <strong>Multiple</strong>
+            <span>Cash and digital payment options</span>
+          </article>
+
+          <article>
+            <strong>Local</strong>
+            <span>Convenient East Aluva location</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="visit" class="section visit-section">
+      <div class="container visit-grid">
+        <div class="map-placeholder">
+          <div>
+            <span class="map-pin" aria-hidden="true">M</span>
+            <h2>Manju Factory Outlet Aluva</h2>
+            <p>Plus Code: 4959+6G Aluva, Kerala</p>
+
+            <a
+              class="button button-primary"
+              href="https://www.google.com/maps/search/?api=1&query=Manju+Factory+Outlet+Aluva"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Open in Google Maps
+            </a>
+          </div>
+        </div>
+
+        <div class="visit-content">
+          <p class="eyebrow">Plan your visit</p>
+          <h2>Find us near Thottumugham Bridge.</h2>
+
+          <div class="detail">
+            <span>Address</span>
+            <p>
+              AM Road, near Thottumugham Bridge, East Aluva,
+              Kerala 683101
+            </p>
+          </div>
+
+          <div class="detail">
+            <span>Store hours</span>
+            <p>Monday-Saturday: 9:30 AM-8:30 PM</p>
+            <p>Sunday: 10:00 AM-7:00 PM</p>
+          </div>
+
+          <div class="detail">
+            <span>Payments listed</span>
+            <p>Cash, UPI, credit cards, debit cards, and NFC payments</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact-section">
+      <div class="container contact-grid">
+        <div>
+          <p class="eyebrow">Contact the outlet</p>
+          <h2>Ask about products, sizes, or availability.</h2>
+
+          <p>
+            This starter form opens your email application. Replace the
+            destination email and add the confirmed Aluva phone number before
+            publishing the website.
+          </p>
+        </div>
+
+        <form id="contact-form" class="contact-form" novalidate>
+          <div class="form-field">
+            <label for="customer-name">Your name</label>
+            <input
+              id="customer-name"
+              name="name"
+              type="text"
+              autocomplete="name"
+              required
+            >
+          </div>
+
+          <div class="form-field">
+            <label for="customer-phone">Phone number</label>
+            <input
+              id="customer-phone"
+              name="phone"
+              type="tel"
+              autocomplete="tel"
+              inputmode="tel"
+              required
+            >
+          </div>
+
+          <div class="form-field">
+            <label for="customer-message">How can we help?</label>
+            <textarea
+              id="customer-message"
+              name="message"
+              rows="5"
+              required
+            ></textarea>
+          </div>
+
+          <button class="button button-primary" type="submit">
+            Send enquiry
+          </button>
+
+          <p id="form-message" class="form-message" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-wrapper">
+      <div>
+        <a class="brand footer-brand" href="#home">
+          <span class="brand-mark">M</span>
+          <span>
+            <strong>Manju</strong>
+            <small>Factory Outlet</small>
+          </span>
+        </a>
+
+        <p>Affordable fashion in Aluva, Kerala.</p>
+      </div>
+
+      <div class="footer-links">
+        <a href="#categories">Categories</a>
+        <a href="#about">About</a>
+        <a href="#visit">Visit</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+      <p>&copy; <span id="current-year"></span> Manju Factory Outlet.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
